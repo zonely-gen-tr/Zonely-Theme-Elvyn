@@ -1,0 +1,43 @@
+{
+  "id": "Elvyn",
+  "name": "Elvyn",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Lead with a cinematic game banner, then guide readers through wide story images and player highlights.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Src/Views/Themes/Elvyn/Assets/img/preview-light.png",
+  "previewDark": "/Files/Src/Views/Themes/Elvyn/Assets/img/preview-dark.png",
+  "category": "game",
+  "extends": "",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "localizedDescriptions": {
+    "cs_CZ": "Jemný vzhled.",
+    "de_DE": "Eine sanfte Optik.",
+    "en_US": "Lead with a cinematic game banner, then guide readers through wide story images and player highlights.",
+    "es_ES": "Un aspecto suave.",
+    "fr_FR": "Une allure douce.",
+    "hi_IN": "एक सौम्य रूप।",
+    "hu_HU": "Lágy megjelenés.",
+    "it_IT": "Un aspetto delicato.",
+    "ja_JP": "やわらかな佇まい。",
+    "nb_NO": "Et mykt uttrykk.",
+    "nl_NL": "Een zachte uitstraling.",
+    "pl_PL": "Łagodny wygląd.",
+    "pt_BR": "Um visual suave.",
+    "ro_RO": "Un aspect delicat.",
+    "ru_RU": "Мягкий облик.",
+    "sv_SE": "Ett mjukt uttryck.",
+    "tr_TR": "Yumuşak bir görünüm.",
+    "vi_VN": "Vẻ ngoài nhẹ nhàng.",
+    "zh_CN": "柔和的观感。"
+  },
+  "interiorFramework": "bootstrap",
+  "previewAccent": "#2a6b72"
+}
