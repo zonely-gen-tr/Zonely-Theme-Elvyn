@@ -1,7 +1,7 @@
 {
   "id": "Elvyn",
   "name": "Elvyn",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Lead with a cinematic game banner, then guide readers through wide story images and player highlights.",
   "public": true,
@@ -9,8 +9,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Src/Views/Themes/Elvyn/Assets/img/preview-light.png",
-  "previewDark": "/Files/Src/Views/Themes/Elvyn/Assets/img/preview-dark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "",
   "base": false,

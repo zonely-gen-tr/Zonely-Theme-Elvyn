@@ -2,11 +2,15 @@
 
 Lead with a cinematic game banner, then guide readers through wide story images and player highlights.
 
-[Download Elvyn 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Elvyn/releases/download/v5.1.0/Zonely-Elvyn-5.1.0-01bcd7608494deef.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Elvyn/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Elvyn 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Elvyn/releases/download/v5.1.1/Zonely-Elvyn-5.1.1-9b8a58d7fea6b0d3.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Elvyn/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Elvyn in light mode](preview/light.webp) | ![Elvyn in dark mode](preview/dark.webp) |
+| ![Elvyn in light mode](showcase/Elvyn-light.webp) | ![Elvyn in dark mode](showcase/Elvyn-dark.webp) |
+
+[Open the full light preview](showcase/Elvyn-light.webp) · [Open the full dark preview](showcase/Elvyn-dark.webp)
 
 ## Use Elvyn
 
